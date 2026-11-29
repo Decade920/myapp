@@ -1,5 +1,4 @@
 # myapp · Kubernetes 微服务与云原生实践
-> **👨‍💻 彭治皓** | 7年运维经验 | 专注云原生 | **求职意向：云原生运维 / K8s 运维工程师（深圳）**
 > 
 > 这是一个从零搭建的生产级 GitOps 闭环与可观测性平台，完整覆盖了从 K8s 集群初始化、微服务拆分、CI/CD 全自动交付到 Prometheus + Loki 监控告警的全链路实战。围绕 Kubernetes 集群部署、容器化应用和可观测性搭建的实践项目。仓库包含 Ansible 集群初始化脚本、基于 Flask 的示例服务、RabbitMQ 消息消费者，以及用于部署应用和基础设施组件的 Helm Chart。项目同时保留 Gitea Actions 构建流程，用于构建容器镜像并更新 Chart 中的镜像版本。
 
@@ -172,9 +171,5 @@ Consumer 默认连接主机名为 `rabbitmq-service` 的 RabbitMQ 服务，并�
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-*   **姓名**：彭治皓
-*   **电话**：15576264007
-*   **邮箱**：424221714@qq.com
-*   **期望城市**：北上广深杭川、长沙
 
 *如果这个项目对你有启发，欢迎 Star ⭐*
